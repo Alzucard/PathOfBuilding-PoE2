@@ -3629,7 +3629,7 @@ c["225% increased Evasion and Energy Shield"]={{[1]={flags=0,keywordFlags=0,name
 c["23 Life gained when you Block"]={{[1]={flags=0,keywordFlags=0,name="LifeOnBlock",type="BASE",value=23}},nil}
 c["23% Chance to gain a charge when you kill an enemy"]={nil,"a charge  "}
 c["23% Surpassing chance for Empowered Slams to cause an Aftershock"]={{[1]={[1]={skillType=93,type="SkillType"},[2]={type="Condition",var="Empowered"},flags=0,keywordFlags=0,name="AftershockChance",type="BASE",value=23}},nil}
-c["23% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={[1]={type="Condition",var="CriticalStrike"},flags=2,keywordFlags=0,name="Damage",type="BASE",value=23}}," for    to be Lucky "}
+c["23% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={flags=2,keywordFlags=0,name="CritLuckyHitsChance",type="BASE",value=23}},nil}
 c["23% chance to Avoid Elemental Ailments"]={{[1]={flags=0,keywordFlags=0,name="AvoidElementalAilments",type="BASE",value=23}},nil}
 c["23% chance to gain a Power, Frenzy, or Endurance Charge on kill"]={nil,"a Power, Frenzy, or Endurance Charge  "}
 c["23% chance when you gain a Power Charge to gain an additional Power Charge"]={{}," when you gain a Power Charge to gain an additional Power Charge "}
@@ -4169,8 +4169,7 @@ c["30% Surpassing Chance for Fissures to Branch an additional time"]={{},"% Surp
 c["30% Surpassing Chance to create an additional Fissure"]={{},"% Surpassing Chance to create an additional Fissure "}
 c["30% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy if you have the Way of the Mountain Ascendancy Passive Skill"]={{},"% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy if you have the Way of the Mountain Ascendancy Passive Skill "}
 c["30% chance for Lightning Damage with Hits to be Lucky"]={{[1]={flags=0,keywordFlags=0,name="LightningLuckyHitsChance",type="BASE",value=30}},nil}
-c["30% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={[1]={type="Condition",var="CriticalStrike"},flags=2,keywordFlags=0,name="Damage",type="BASE",value=30}}," for    to be Lucky "}
-c["30% chance for Spell Damage with Critical Hits to be Lucky 60% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={[1]={type="Condition",var="CriticalStrike"},[2]={type="Condition",var="CriticalStrike"},flags=2,keywordFlags=0,name="Damage",type="BASE",value=30}}," for    to be Lucky 60% chance for Spell Damage  to be Lucky "}
+c["30% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={flags=2,keywordFlags=0,name="CritLuckyHitsChance",type="BASE",value=30}},nil}
 c["30% chance for Spell Skills to fire 2 additional Projectiles"]={{[1]={flags=2,keywordFlags=0,name="TwoAdditionalProjectilesChance",type="BASE",value=30}},nil}
 c["30% chance to Avoid Chaos Damage from Hits"]={{[1]={flags=0,keywordFlags=0,name="AvoidChaosDamageChance",type="BASE",value=30}},nil}
 c["30% chance to Avoid Cold Damage from Hits"]={{[1]={flags=0,keywordFlags=0,name="AvoidColdDamageChance",type="BASE",value=30}},nil}
@@ -5001,8 +5000,8 @@ c["45% increased Area Damage"]={{[1]={flags=512,keywordFlags=0,name="Damage",typ
 c["45% increased Armour"]={{[1]={flags=0,keywordFlags=0,name="Armour",type="INC",value=45}},nil}
 c["45% increased Armour and Energy Shield"]={{[1]={flags=0,keywordFlags=0,name="ArmourAndEnergyShield",type="INC",value=45}},nil}
 c["45% increased Blind Effect"]={{[1]={flags=0,keywordFlags=0,name="EnemyModifier",type="LIST",value={mod={flags=0,keywordFlags=0,name="BlindEffect",type="INC",value=45}}}},nil}
-end)();(function()
 c["45% increased Critical Hit Chance against Marked Enemies"]={{[1]={[1]={actor="enemy",type="ActorCondition",var="Marked"},flags=0,keywordFlags=0,name="CritChance",type="INC",value=45}},nil}
+end)();(function()
 c["45% increased Critical Hit chance with Ambushing Skills"]={{[1]={flags=0,keywordFlags=0,name="CritChance",type="INC",value=45}},"  with Ambushing Skills "}
 c["45% increased Damage against Enemies with Fully Broken Armour"]={{[1]={[1]={actor="enemy",type="ActorCondition",var="ArmourFullyBroken"},flags=0,keywordFlags=0,name="Damage",type="INC",value=45}},nil}
 c["45% increased Damage while Channelling"]={{[1]={[1]={type="Condition",var="Channelling"},flags=0,keywordFlags=0,name="Damage",type="INC",value=45}},nil}
@@ -5644,8 +5643,7 @@ c["6% reduced Projectile Speed"]={{[1]={flags=0,keywordFlags=0,name="ProjectileS
 c["6% reduced Slowing Potency of Debuffs on You"]={{[1]={flags=0,keywordFlags=0,name="SlowEffectOnSelf",type="INC",value=-6}},nil}
 c["60 Life Regeneration per second"]={{[1]={flags=0,keywordFlags=0,name="LifeRegen",type="BASE",value=60}},nil}
 c["60% chance for Lightning Skills to Chain an additional time"]={{[1]={flags=0,keywordFlags=128,name="ChainChance",type="BASE",value=60}},nil}
-c["60% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={[1]={type="Condition",var="CriticalStrike"},flags=2,keywordFlags=0,name="Damage",type="BASE",value=60}}," for    to be Lucky "}
-c["60% chance for Spell Damage with Critical Hits to be Lucky +10% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier"]={{[1]={[1]={type="Condition",var="CriticalStrike"},[2]={type="Multiplier",var="ColdResistModItem"},flags=2,keywordFlags=0,name="Damage",type="BASE",value=60}}," for    to be Lucky +10% to Fire and Lightning Resistances  "}
+c["60% chance for Spell Damage with Critical Hits to be Lucky"]={{[1]={flags=2,keywordFlags=0,name="CritLuckyHitsChance",type="BASE",value=60}},nil}
 c["60% chance to Poison on Hit with this weapon"]={{[1]={[1]={type="Condition",var="{Hand}Attack"},[2]={neg=true,skillType=166,type="SkillType"},flags=8192,keywordFlags=0,name="PoisonChance",type="BASE",value=60}},nil}
 c["60% increased Armour"]={{[1]={flags=0,keywordFlags=0,name="Armour",type="INC",value=60}},nil}
 c["60% increased Armour and Energy Shield"]={{[1]={flags=0,keywordFlags=0,name="ArmourAndEnergyShield",type="INC",value=60}},nil}
@@ -8409,7 +8407,7 @@ c["Damage over Time cannot bypass your Energy Shield"]={nil,"Damage over Time ca
 c["Damage per 10 Blood Loss on you"]={nil,"Damage per 10 Blood Loss on you "}
 c["Damage per 10 Blood Loss on you Take Physical Damage equal to 8% of your maximum Life when you use an Attack"]={nil,"Damage per 10 Blood Loss on you Take Physical Damage equal to 8% of your maximum Life when you use an Attack "}
 c["Damage taken Recouped as Life is also Recouped as Energy Shield"]={{[1]={flags=0,keywordFlags=0,name="AddLifeRecoupToEnergyShieldRecoup",type="FLAG",value=true}},nil}
-c["Damage with Critical Hits against Pinned targets is Lucky"]={nil,"Damage with Critical Hits against Pinned targets is Lucky "}
+c["Damage with Critical Hits against Pinned targets is Lucky"]={{[1]={[1]={actor="enemy",type="ActorCondition",var="Pinned"},flags=0,keywordFlags=0,name="CritLucky",type="FLAG",value=true}},nil}
 c["Damage with Hits is Lucky against Heavy Stunned Enemies"]={{[1]={[1]={actor="enemy",type="ActorCondition",var="HeavyStunned"},flags=0,keywordFlags=0,name="LuckyHitsChance",type="BASE",value=100}},nil}
 c["Damaging Ailments Cannot Be inflicted on you while you already have one"]={nil,"Damaging Ailments Cannot Be inflicted on you while you already have one "}
 c["Damaging Ailments Cannot Be inflicted on you while you already have one 20% increased Magnitude of Damaging Ailments you inflict"]={nil,"Damaging Ailments Cannot Be inflicted on you while you already have one 20% increased Magnitude of Damaging Ailments you inflict "}
@@ -9557,7 +9555,7 @@ c["Grants Moderate Siege Affinity"]={{[1]={[1]={skillType=2,type="SkillType"},[2
 c["Grants Moderate Skulking Affinity"]={{[1]={[1]={threshold=2,type="MultiplierThreshold",var="AffinityItemcritical"},flags=0,keywordFlags=0,name="EnemyModifier",type="LIST",value={mod={flags=4,keywordFlags=0,name="CritMultiplier",type="INC",value=-20}}},[2]={[1]={threshold=4,type="MultiplierThreshold",var="AffinityItemcritical"},flags=0,keywordFlags=0,name="CritMultiplier",type="INC",value=12}},nil}
 c["Grants Moderate Slinger Affinity"]={{[1]={[1]={threshold=1,type="MultiplierThreshold",var="AffinityItemcaster"},flags=2,keywordFlags=0,name="ProjectileSpeed",type="INC",value=15},[2]={[1]={threshold=2,type="MultiplierThreshold",var="AffinityItemcaster"},flags=16,keywordFlags=0,name="Speed",type="INC",value=4},[3]={[1]={threshold=3,type="MultiplierThreshold",var="AffinityItemcaster"},flags=2,keywordFlags=0,name="TwoAdditionalProjectilesChance",type="BASE",value=15},[4]={[1]={threshold=4,type="MultiplierThreshold",var="AffinityItemcaster"},flags=2,keywordFlags=0,name="Damage",type="INC",value=12}},nil}
 c["Grants Moderate Static Affinity"]={{[1]={[1]={threshold=1,type="MultiplierThreshold",var="AffinityItemlightning"},flags=0,keywordFlags=0,name="LightningResistMax",type="BASE",value=1},[2]={[1]={threshold=2,type="MultiplierThreshold",var="AffinityItemlightning"},flags=0,keywordFlags=0,name="SelfShockEffect",type="INC",value=-20},[3]={[1]={threshold=3,type="MultiplierThreshold",var="AffinityItemlightning"},flags=0,keywordFlags=0,name="EnemyShockChance",type="INC",value=20},[4]={[1]={threshold=4,type="MultiplierThreshold",var="AffinityItemlightning"},flags=0,keywordFlags=0,name="EnemyShockMagnitude",type="INC",value=20}},nil}
-c["Grants Moderate Subdual Affinity"]={{[1]={[1]={type="Global"},[2]={threshold=2,type="MultiplierThreshold",var="AffinityItemphysical"},flags=0,keywordFlags=0,name="PhysicalDamage",type="INC",value=12},[2]={[1]={threshold=3,type="MultiplierThreshold",var="AffinityItemphysical"},flags=0,keywordFlags=0,name="EnemyPinBuildup",type="INC",value=33}},nil}
+c["Grants Moderate Subdual Affinity"]={{[1]={[1]={type="Global"},[2]={threshold=2,type="MultiplierThreshold",var="AffinityItemphysical"},flags=0,keywordFlags=0,name="PhysicalDamage",type="INC",value=12},[2]={[1]={threshold=3,type="MultiplierThreshold",var="AffinityItemphysical"},flags=0,keywordFlags=0,name="EnemyPinBuildup",type="INC",value=33},[3]={[1]={actor="enemy",type="ActorCondition",var="Pinned"},[2]={threshold=5,type="MultiplierThreshold",var="AffinityItemphysical"},flags=0,keywordFlags=0,name="CritLucky",type="FLAG",value=true}},nil}
 c["Grants Moderate Thirst Affinity"]={{[1]={[1]={threshold=1,type="MultiplierThreshold",var="AffinityItemlife"},flags=0,keywordFlags=0,name="FlaskLifeRecovery",type="INC",value=20},[2]={[1]={threshold=2,type="MultiplierThreshold",var="AffinityItemlife"},flags=0,keywordFlags=0,name="Life",type="INC",value=4},[3]={[1]={threshold=3,type="MultiplierThreshold",var="AffinityItemlife"},flags=0,keywordFlags=0,name="LifeFlaskChargesGained",type="INC",value=33},[4]={[1]={threshold=4,type="MultiplierThreshold",var="AffinityItemlife"},flags=0,keywordFlags=0,name="LifeRegen",type="INC",value=25},[5]={[1]={threshold=5,type="MultiplierThreshold",var="AffinityItemlife"},flags=0,keywordFlags=0,name="LifeFlaskChargesGenerated",type="BASE",value=1}},nil}
 c["Grants Moderate Tumble Affinity"]={{[1]={[1]={threshold=1,type="MultiplierThreshold",var="AffinityItemspeed"},flags=0,keywordFlags=0,name="MovementSpeed",type="INC",value=3},[2]={[1]={neg=true,type="Condition",var="DodgeRolledRecently"},[2]={threshold=4,type="MultiplierThreshold",var="AffinityItemspeed"},flags=0,keywordFlags=0,name="DodgeRollDistance",type="BASE",value=1}},nil}
 c["Grants Moderate Vigour Affinity"]={{[1]={[1]={skillType=39,type="SkillType"},[2]={threshold=1,type="MultiplierThreshold",var="AffinityItemaura"},flags=0,keywordFlags=0,name="ReservationEfficiency",type="INC",value=6},[2]={[1]={skillType=39,type="SkillType"},[2]={threshold=2,type="MultiplierThreshold",var="AffinityItemaura"},flags=0,keywordFlags=0,name="Magnitude",type="INC",value=12},[3]={[1]={threshold=4,type="MultiplierThreshold",var="AffinityItemaura"},flags=0,keywordFlags=0,name="PresenceArea",type="INC",value=16}},nil}
@@ -10003,9 +10001,9 @@ c["Heist Chests have 25% chance to contain nothing"]={nil,"Heist Chests have 25%
 c["Heist Chests have a 100% chance to Duplicate their contents"]={nil,"Heist Chests have a 100% chance to Duplicate their contents "}
 c["Herald Skills deal 100% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=100}},nil}
 c["Herald Skills deal 20% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=20}},nil}
-end)();(function()
 c["Herald Skills deal 30% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=30}},nil}
 c["Herald Skills deal 65% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=65}},nil}
+end)();(function()
 c["Herald Skills deal 75% increased Damage"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="Damage",type="INC",value=75}},nil}
 c["Herald Skills have 25% increased Area of Effect"]={{[1]={[1]={skillType=52,type="SkillType"},flags=0,keywordFlags=0,name="AreaOfEffect",type="INC",value=25}},nil}
 c["Herald of Agony has 35% increased Mana Reservation Efficiency"]={nil,"Herald of Agony has 35% increased Mana Reservation Efficiency "}
